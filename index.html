@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Đăng ký xe về Thiền Viện Trúc Lâm Tây Thiên</title>
+  <meta name="description" content="Đăng ký xe về Thiền Viện Trúc Lâm Tây Thiên · Chủ Nhật, 20/12/2026 (12/11 Bính Ngọ) · Lệ phí 50.000đ / 1 người / 2 chiều · Đoàn TTNPT Trúc Lâm Tây Thiên." />
+  <meta name="theme-color" content="#0E0D0C" id="meta-theme-color" />
+
+  <!-- Open Graph / Zalo & Facebook Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:title" content="Đăng ký xe về Thiền Viện Trúc Lâm Tây Thiên" />
+  <meta property="og:description" content="Chủ Nhật, 20/12/2026 (12/11 Bính Ngọ) · Đi 5h30 sáng tại Công viên Hòa Bình · Về 16h00 chiều · Lệ phí 50.000đ/người/2 chiều." />
+  <meta property="og:image" content="./assets/hero-taythien.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Đăng ký xe về Thiền Viện Trúc Lâm Tây Thiên" />
+  <meta name="twitter:description" content="Đăng ký xe &amp; tra cứu số xe · Đoàn TTNPT Trúc Lâm Tây Thiên." />
+  <meta name="twitter:image" content="./assets/hero-taythien.webp" />
+
+  <!-- Favicon lá Bồ Đề vàng hổ phách đặc -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 80'%3E%3Cpath fill='%23E89A3C' d='M32 2C32.8 11 35.5 16.5 42 22.5C51.5 31 57.5 40.5 56 51.5C54.6 61.5 45.8 67.5 36.6 65.2C34.4 64.6 33.4 65.2 33.3 67.6L33.3 76.2C33.3 77.1 32.7 77.8 32 77.8C31.3 77.8 30.7 77.1 30.7 76.2L30.7 67.6C30.6 65.2 29.6 64.6 27.4 65.2C18.2 67.5 9.4 61.5 8 51.5C6.5 40.5 12.5 31 22 22.5C28.5 16.5 31.2 11 32 2Z'/%3E%3C/svg%3E" />
+
+  <!-- Khôi phục chế độ màu & cỡ chữ lớn trước khi vẽ giao diện (chống nháy sáng) -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("tt_theme");
+        var theme = savedTheme === "light" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+        var meta = document.getElementById("meta-theme-color");
+        if (meta) meta.setAttribute("content", theme === "light" ? "#FAF8F4" : "#0E0D0C");
+        if (localStorage.getItem("tt_large_text") === "1") {
+          document.documentElement.classList.add("large-text");
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Google Fonts hỗ trợ đầy đủ dấu tiếng Việt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css?v=4" />
+</head>
+<body>
+  <!-- Định nghĩa symbol Lá Bồ Đề vàng hổ phách đặc (dùng chung 100% đồng nhất) -->
+  <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true">
+    <defs>
+      <linearGradient id="bodhi-amber-grad" x1="20%" y1="0%" x2="80%" y2="100%">
+        <stop offset="0%" stop-color="#F5B959" />
+        <stop offset="100%" stop-color="#E08B2B" />
+      </linearGradient>
+      <symbol id="bodhi-leaf" viewBox="0 0 64 80">
+        <path d="M32 2C32.8 11 35.5 16.5 42 22.5C51.5 31 57.5 40.5 56 51.5C54.6 61.5 45.8 67.5 36.6 65.2C34.4 64.6 33.4 65.2 33.3 67.6L33.3 76.2C33.3 77.1 32.7 77.8 32 77.8C31.3 77.8 30.7 77.1 30.7 76.2L30.7 67.6C30.6 65.2 29.6 64.6 27.4 65.2C18.2 67.5 9.4 61.5 8 51.5C6.5 40.5 12.5 31 22 22.5C28.5 16.5 31.2 11 32 2Z" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Lớp nền cố định toàn màn hình: 3 lá Bồ Đề bokeh mềm không bao giờ bị header cắt mép -->
+  <div class="ambient-bokeh-layer" aria-hidden="true">
+    <svg class="bokeh-leaf bokeh-leaf--1" viewBox="0 0 64 80">
+      <use href="#bodhi-leaf" />
+    </svg>
+    <svg class="bokeh-leaf bokeh-leaf--2" viewBox="0 0 64 80">
+      <use href="#bodhi-leaf" />
+    </svg>
+    <svg class="bokeh-leaf bokeh-leaf--3" viewBox="0 0 64 80">
+      <use href="#bodhi-leaf" />
+    </svg>
+  </div>
+
+  <!-- Lớp hạt film grain nhẹ phủ nền kiểu antwi.dev -->
+  <div class="film-grain-layer" aria-hidden="true"></div>
+
+  <!-- Khung nội dung chính: 1 cột căn giữa max-width 560px (Phương án 4 — Combo Nghệ Thuật Đỉnh Cao) -->
+  <div class="page-shell">
+    <!-- Thanh đầu trang tối giản nổi mượt trên ảnh bìa full-bleed -->
+    <header class="top-bar">
+      <div class="brand-mark">
+        <svg class="brand-leaf" width="18" height="22" viewBox="0 0 64 80" aria-hidden="true">
+          <use href="#bodhi-leaf" />
+        </svg>
+        <span class="brand-text" id="brand-organizer">Đoàn TTNPT Trúc Lâm Tây Thiên</span>
+      </div>
+      <div class="top-actions">
+        <button
+          type="button"
+          id="btn-large-text"
+          class="icon-btn icon-btn--text"
+          aria-pressed="false"
+          aria-label="Bật hoặc tắt chế độ cỡ chữ lớn"
+          title="Cỡ chữ lớn"
+        >
+          A+
+        </button>
+        <button
+          type="button"
+          id="btn-theme-toggle"
+          class="icon-btn"
+          aria-label="Chuyển giữa nền tối và nền sáng"
+          title="Đổi giao diện Sáng / Tối"
+        >
+          <svg class="theme-icon theme-icon--sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="theme-icon theme-icon--moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Vùng Hero Full-Bleed: Quầng sáng bình minh + Ảnh bìa hòa nền + Nhãn dọc Á Đông + 2D Canvas lá Bồ Đề -->
+    <section class="hero" id="hero-section">
+      <div class="hero-media">
+        <div class="hero-dawn-glow" aria-hidden="true"></div>
+        <img
+          src="./assets/hero-taythien.webp"
+          alt="Toàn cảnh Thiền Viện Trúc Lâm Tây Thiên ẩn hiện trong mây núi Tam Đảo"
+          class="hero-cover"
+          width="960"
+          height="540"
+          decoding="async"
+          fetchpriority="high"
+        />
+        <span class="tategaki-date" id="hero-lunar-vertical" aria-hidden="true">12 · 11 · BÍNH NGỌ</span>
+      </div>
+
+      <!-- Canvas 2D chỉ chạy gọn trong vùng Hero, không bay đè lên Form hay mã QR -->
+      <canvas id="hero-leaves-canvas" class="hero-leaves-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero-content">
+        <div class="hero-crest-row">
+          <div class="ritual-crest" aria-hidden="true">
+            <span class="ritual-ripple" id="intro-ripple"></span>
+            <svg viewBox="0 0 64 80"><use href="#bodhi-leaf" /></svg>
+          </div>
+          <p class="hero-kicker mono-num" id="hero-event-date">Chủ Nhật, 20/12/2026 (12/11 Bính Ngọ)</p>
+        </div>
+
+        <h1 class="hero-title" id="hero-title">Thiền Viện Trúc Lâm Tây Thiên</h1>
+
+        <p class="hero-lead" id="hero-lead">
+          Đoàn tổ chức xe đưa đón Phật tử về tu học ngày
+          <span class="hl" id="hl-date">Chủ Nhật, 20/12/2026</span>.
+          Xe khởi hành lúc <span class="hl" id="hl-depart-time">5h30 sáng</span>
+          tại <a href="https://goo.gl/maps/2sFC7FztnNaRq5EN6" target="_blank" rel="noopener noreferrer" class="inline-map-link" id="hl-depart-link">Cổng Đông Công viên Hòa Bình</a>,
+          đón về lúc <span class="hl" id="hl-return-time">16h00 chiều</span>
+          với lệ phí <span class="hl mono-num" id="hl-fee">50.000đ</span> / 1 người / 2 chiều.
+        </p>
+
+        <!-- Thanh điều khiển hiệu ứng mở đầu (chỉ hiện khi đang phát intro) -->
+        <div class="intro-controls" id="intro-controls" hidden>
+          <button type="button" class="intro-ctrl-btn" id="btn-intro-fast">Tua nhanh (4x)</button>
+          <span class="intro-ctrl-sep" aria-hidden="true">|</span>
+          <button type="button" class="intro-ctrl-btn" id="btn-intro-skip">Bỏ qua</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trục hành trình hairline 1px (Anti-UI giàu không gian âm Ma) -->
+    <section class="journey-axis" aria-label="Thông tin chuyến xe">
+      <div class="journey-track">
+        <div class="j-node j-node--go">
+          <p class="j-time mono-num"><span id="fact-depart-time">5h30 sáng</span> · KHỞI HÀNH</p>
+          <p class="j-place">
+            <span id="fact-depart-location">Cổng Đông Công viên Hòa Bình (Đường Đỗ Nhuận, Bắc Từ Liêm, HN)</span>
+            <a
+              href="https://goo.gl/maps/2sFC7FztnNaRq5EN6"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="map-chip"
+              id="fact-maps-link"
+            >
+              Xem bản đồ ↗
+            </a>
+          </p>
+        </div>
+        <div class="j-node">
+          <p class="j-time mono-num"><span id="fact-return-time">16h00 chiều</span> · ĐÓN VỀ</p>
+          <p class="j-place" id="fact-return-location">Bãi đỗ xe Thiền Viện Trúc Lâm Tây Thiên</p>
+        </div>
+      </div>
+      <div class="fee-row">
+        Lệ phí <strong class="hl-text" id="fact-fee"><span class="mono-num">50.000đ</span> / 1 người / 2 chiều</strong>.
+        <span id="fact-policy">Tự động hủy đơn nếu không chuyển khoản trong vòng 48 giờ; không hoàn lệ phí khi hủy.</span>
+      </div>
+    </section>
+
+    <!-- Thanh điều hướng 2 Tab hairline chuẩn WAI-ARIA -->
+    <nav class="tabs-wrap" aria-label="Chức năng chính">
+      <div class="tablist" role="tablist" aria-label="Đăng ký và tra cứu xe" data-active-index="0">
+        <div class="tab-indicator" id="tab-indicator" aria-hidden="true"></div>
+        <button
+          type="button"
+          role="tab"
+          id="tab-register"
+          class="tab-btn"
+          aria-selected="true"
+          aria-controls="panel-register"
+          tabindex="0"
+        >
+          Đăng ký xe
+        </button>
+        <button
+          type="button"
+          role="tab"
+          id="tab-lookup"
+          class="tab-btn"
+          aria-selected="false"
+          aria-controls="panel-lookup"
+          tabindex="-1"
+        >
+          Tra cứu &amp; Số xe
+        </button>
+      </div>
+    </nav>
+
+    <!-- Vùng thông báo chung (a11y live region) -->
+    <div id="global-alert" class="alert-banner" role="status" aria-live="polite" hidden></div>
+
+    <!-- Nội dung chính -->
+    <main class="main-content">
+      <!-- ==================== TAB 1: ĐĂNG KÝ XE ==================== -->
+      <section
+        id="panel-register"
+        role="tabpanel"
+        aria-labelledby="tab-register"
+        class="tab-panel"
+      >
+        <!-- 1A. Form điền thông tin đăng ký (Sơn Mài / Giấy Dó có cạnh sáng 1px) -->
+        <div id="view-form" class="card surface-card">
+          <div class="card-head">
+            <p class="card-eyebrow mono-num">01 · Ghi danh hành hương</p>
+            <h2 class="card-title">Thông tin Phật tử đi xe</h2>
+            <p class="card-sub">Một số điện thoại có thể đăng ký hộ nhiều người thân trong gia đình.</p>
+          </div>
+
+          <form id="register-form" novalidate>
+            <div class="field-group">
+              <label for="input-fullname" class="field-label">
+                Họ và tên <span class="req" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="input-fullname"
+                name="fullName"
+                class="field-input"
+                placeholder="Ví dụ: Nguyễn Thị Thanh Thủy"
+                autocomplete="name"
+                maxlength="80"
+                required
+              />
+              <p class="field-error" id="err-fullName" role="alert" hidden></p>
+            </div>
+
+            <div class="field-row">
+              <div class="field-group">
+                <label for="input-birthyear" class="field-label">
+                  Năm sinh <span class="req" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="input-birthyear"
+                  name="birthYear"
+                  class="field-input mono-num"
+                  placeholder="Ví dụ: 1968"
+                  inputmode="numeric"
+                  pattern="[0-9]{4}"
+                  autocomplete="bday-year"
+                  maxlength="4"
+                  required
+                />
+                <p class="field-error" id="err-birthYear" role="alert" hidden></p>
+              </div>
+
+              <div class="field-group">
+                <label for="input-phone" class="field-label">
+                  Số điện thoại (10 số) <span class="req" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="tel"
+                  id="input-phone"
+                  name="phone"
+                  class="field-input mono-num"
+                  placeholder="0398528193"
+                  inputmode="tel"
+                  autocomplete="tel"
+                  maxlength="13"
+                  required
+                />
+                <p class="field-error" id="err-phone" role="alert" hidden></p>
+              </div>
+            </div>
+
+            <!-- 2 ô cam kết bấm được toàn bộ thẻ -->
+            <fieldset class="commit-fieldset">
+              <legend class="field-label">Xác nhận giờ tập trung <span class="req" aria-hidden="true">*</span></legend>
+
+              <label class="commit-card" for="check-depart">
+                <input type="checkbox" id="check-depart" name="commitDepart" class="commit-checkbox" />
+                <span class="commit-box" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                    <path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="commit-copy">
+                  Tôi cam kết có mặt đúng <strong class="hl-text" id="commit-depart-time">5h30 sáng</strong> tại
+                  <span id="commit-depart-loc">Cổng Đông Công viên Hòa Bình</span> để lên xe đúng giờ.
+                </span>
+              </label>
+              <p class="field-error" id="err-commitDepart" role="alert" hidden></p>
+
+              <label class="commit-card" for="check-return">
+                <input type="checkbox" id="check-return" name="commitReturn" class="commit-checkbox" />
+                <span class="commit-box" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                    <path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="commit-copy">
+                  Tôi cam kết tập trung đúng <strong class="hl-text" id="commit-return-time">16h00 chiều</strong>
+                  tại bãi đỗ xe Thiền Viện để xe về, và hiểu rõ quy định tự hủy sau
+                  <span class="mono-num">48</span> giờ nếu chưa chuyển khoản, không hoàn lệ phí khi hủy.
+                </span>
+              </label>
+              <p class="field-error" id="err-commitReturn" role="alert" hidden></p>
+            </fieldset>
+
+            <button type="submit" id="btn-submit-register" class="btn btn-primary btn-full">
+              <span class="btn-label">Tiếp tục lấy mã QR chuyển khoản (50.000đ)</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- 1B. Màn hình Thanh toán QR (payOS VA) — Dáng Ấn Chỉ Hành Hương -->
+        <div id="view-qr" class="master-pass" hidden>
+          <div class="mp-top">
+            <span class="crop-mark cm-tl" aria-hidden="true"></span>
+            <span class="crop-mark cm-tr" aria-hidden="true"></span>
+
+            <div class="qr-top">
+              <div class="status-pill status-pill--pending">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span>Đang chờ chuyển khoản</span>
+              </div>
+              <div class="countdown-box" aria-label="Thời gian giữ chỗ còn lại">
+                <span class="countdown-label">Hạn giữ chỗ</span>
+                <strong id="qr-countdown" class="countdown-value mono-num">47:59:59</strong>
+              </div>
+            </div>
+
+            <div class="qr-registrant-summary">
+              <p class="qr-person-name" id="qr-person-name">—</p>
+              <p class="qr-person-meta">
+                Năm sinh <span id="qr-person-birth" class="mono-num">—</span> ·
+                SĐT <span id="qr-person-phone" class="mono-num">—</span> ·
+                Mã đơn <strong id="qr-order-code" class="mono-num">—</strong>
+              </p>
+            </div>
+
+            <!-- Khung trắng tinh khiết bao quanh Canvas QR payOS (luôn nền trắng dù ở Dark Mode) -->
+            <div class="qr-stage">
+              <div class="qr-paper">
+                <canvas id="qr-canvas" width="260" height="260" aria-label="Mã QR chuyển khoản payOS"></canvas>
+                <p class="qr-paper-caption">Quét mã bằng ứng dụng Ngân hàng</p>
+              </div>
+            </div>
+
+            <div class="qr-primary-actions">
+              <button type="button" id="btn-download-qr" class="btn btn-primary btn-full">
+                Tải ảnh mã QR (PNG)
+              </button>
+            </div>
+
+            <!-- Fallback mở ảnh giữ tay lưu cho Zalo/iOS -->
+            <div id="qr-save-fallback" class="save-fallback" hidden>
+              <p class="save-fallback-tip">
+                Nếu trình duyệt Zalo chưa tự tải về, cô chú hãy <strong>nhấn giữ vào ảnh bên dưới</strong> rồi chọn <strong>Lưu ảnh</strong>:
+              </p>
+              <img id="qr-fallback-img" alt="Ảnh mã QR chuyển khoản payOS" class="save-fallback-img" />
+              <button type="button" id="btn-close-qr-fallback" class="btn btn-ghost btn-sm">Ẩn ảnh xem trước</button>
+            </div>
+          </div>
+
+          <div class="mp-tear" aria-hidden="true"><div class="mp-tear-line"></div></div>
+
+          <div class="mp-bottom">
+            <span class="crop-mark cm-bl" aria-hidden="true"></span>
+            <span class="crop-mark cm-br" aria-hidden="true"></span>
+
+            <!-- Thông tin chuyển khoản thủ công kèm nút Sao chép riêng từng dòng -->
+            <div class="transfer-box">
+              <p class="transfer-title">Hoặc chuyển khoản thủ công theo đúng thông tin:</p>
+              <dl class="transfer-list">
+                <div class="transfer-row">
+                  <div class="transfer-info">
+                    <dt>Ngân hàng</dt>
+                    <dd id="tf-bank">—</dd>
+                  </div>
+                </div>
+
+                <div class="transfer-row">
+                  <div class="transfer-info">
+                    <dt>Số tài khoản (VA)</dt>
+                    <dd id="tf-account" class="mono-num tf-strong">—</dd>
+                  </div>
+                  <button type="button" class="copy-btn" data-copy-target="tf-account">Sao chép</button>
+                </div>
+
+                <div class="transfer-row">
+                  <div class="transfer-info">
+                    <dt>Chủ tài khoản</dt>
+                    <dd id="tf-account-name">—</dd>
+                  </div>
+                </div>
+
+                <div class="transfer-row">
+                  <div class="transfer-info">
+                    <dt>Số tiền</dt>
+                    <dd id="tf-amount" class="mono-num tf-strong hl-text">50.000đ</dd>
+                  </div>
+                  <button type="button" class="copy-btn" data-copy-raw="amount">Sao chép</button>
+                </div>
+
+                <div class="transfer-row">
+                  <div class="transfer-info">
+                    <dt>Nội dung chuyển khoản</dt>
+                    <dd id="tf-desc" class="mono-num tf-strong">—</dd>
+                  </div>
+                  <button type="button" class="copy-btn" data-copy-target="tf-desc">Sao chép</button>
+                </div>
+              </dl>
+              <p class="transfer-note">
+                Hệ thống sử dụng tài khoản ảo payOS VA, tự động xác nhận sau khoảng 5–15 giây khi chuyển đúng số tiền (ngay cả khi app ngân hàng tự đổi nội dung).
+              </p>
+            </div>
+
+            <!-- Trạng thái tự kiểm tra thanh toán -->
+            <div class="polling-bar" id="polling-bar">
+              <span id="polling-text">Hệ thống đang tự động kiểm tra giao dịch mỗi 4 giây…</span>
+              <button type="button" id="btn-recheck-status" class="btn btn-secondary btn-sm">Kiểm tra lại</button>
+            </div>
+
+            <!-- Nút xem thử trạng thái đã thanh toán trên bản GitHub Pages tĩnh -->
+            <div id="dev-mock-box" class="dev-mock-box" hidden>
+              <p class="dev-mock-label" id="dev-mock-label">Bản xem trước giao diện · bấm để thử đóng dấu &amp; chuông</p>
+              <button type="button" id="btn-dev-simulate-paid" class="btn btn-dev btn-full">
+                Thử xác nhận 50.000đ (Xem Ấn Chỉ &amp; Chuông)
+              </button>
+            </div>
+
+            <div class="qr-footer-actions">
+              <button type="button" id="btn-back-to-form" class="btn btn-ghost btn-full">
+                Quay lại đăng ký cho người khác
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 1C. Thẻ Xác Nhận Điện Tử — Ấn Chỉ Hành Hương (Khuyết vé + Dấu triện chu sa + Ánh kim) -->
+        <div id="view-confirmed" class="master-pass" hidden>
+          <div class="mp-top">
+            <span class="crop-mark cm-tl" aria-hidden="true"></span>
+            <span class="crop-mark cm-tr" aria-hidden="true"></span>
+
+            <!-- Con dấu triện chu sa hạ xuống đồng bộ với tiếng chuông đồng -->
+            <div class="seal-stamp" id="temple-seal" aria-label="Dấu xác nhận đăng ký">
+              <svg viewBox="0 0 64 80" aria-hidden="true"><use href="#bodhi-leaf" /></svg>
+              <span>Đã xác nhận</span>
+            </div>
+
+            <div class="pass-crest-row">
+              <svg viewBox="0 0 64 80" aria-hidden="true"><use href="#bodhi-leaf" /></svg>
+              <span class="card-eyebrow mono-num" style="margin:0">Ấn chỉ hành hương</span>
+            </div>
+            <h2 class="pass-title">Thẻ xác nhận lên xe</h2>
+            <p class="pass-subtitle" id="pass-event-title">Thiền Viện Trúc Lâm Tây Thiên</p>
+
+            <div class="pass-bus-banner" id="pass-bus-banner">
+              <span class="pass-bus-label">Số xe phân công</span>
+              <strong class="pass-bus-value" id="pass-bus-number">Đang chờ Ban Điều Hành phân xe</strong>
+            </div>
+          </div>
+
+          <div class="mp-tear" aria-hidden="true"><div class="mp-tear-line"></div></div>
+
+          <div class="mp-bottom">
+            <span class="crop-mark cm-bl" aria-hidden="true"></span>
+            <span class="crop-mark cm-br" aria-hidden="true"></span>
+
+            <dl class="pass-details">
+              <div class="pass-row">
+                <dt>Phật tử</dt>
+                <dd id="pass-fullname" class="pass-strong">—</dd>
+              </div>
+              <div class="pass-row">
+                <dt>Năm sinh / SĐT</dt>
+                <dd class="mono-num"><span id="pass-birthyear">—</span> · <span id="pass-phone">—</span></dd>
+              </div>
+              <div class="pass-row">
+                <dt>Mã đơn</dt>
+                <dd id="pass-ordercode" class="mono-num pass-strong">—</dd>
+              </div>
+              <div class="pass-row">
+                <dt>Ngày lễ</dt>
+                <dd id="pass-date">Chủ Nhật, 20/12/2026 (12/11 Bính Ngọ)</dd>
+              </div>
+              <div class="pass-row">
+                <dt>Giờ đi &amp; đón</dt>
+                <dd id="pass-depart">5h30 sáng · Cổng Đông Công viên Hòa Bình</dd>
+              </div>
+              <div class="pass-row">
+                <dt>Giờ về</dt>
+                <dd id="pass-return">16h00 chiều · Bãi đỗ xe Thiền Viện</dd>
+              </div>
+              <div class="pass-row">
+                <dt>Lệ phí đã nhận</dt>
+                <dd id="pass-amount" class="mono-num hl-text pass-strong">50.000đ</dd>
+              </div>
+            </dl>
+
+            <div class="pass-actions">
+              <button type="button" id="btn-download-pass" class="btn btn-primary btn-full">
+                Lưu thẻ xác nhận (PNG)
+              </button>
+              <button type="button" id="btn-register-family" class="btn btn-secondary btn-full">
+                Đăng ký thêm cho người thân
+              </button>
+            </div>
+
+            <div id="pass-save-fallback" class="save-fallback" hidden>
+              <p class="save-fallback-tip">
+                Cô chú có thể <strong>nhấn giữ vào thẻ bên dưới</strong> rồi chọn <strong>Lưu ảnh</strong> để mang theo hôm đi lễ:
+              </p>
+              <img id="pass-fallback-img" alt="Thẻ xác nhận đăng ký xe về Thiền Viện Trúc Lâm Tây Thiên" class="save-fallback-img" />
+              <button type="button" id="btn-close-pass-fallback" class="btn btn-ghost btn-sm">Ẩn ảnh xem trước</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 2: TRA CỨU & SỐ XE ==================== -->
+      <section
+        id="panel-lookup"
+        role="tabpanel"
+        aria-labelledby="tab-lookup"
+        class="tab-panel"
+        hidden
+      >
+        <div class="card surface-card">
+          <div class="card-head">
+            <p class="card-eyebrow mono-num">02 · Tra cứu danh sách</p>
+            <h2 class="card-title">Tra cứu đăng ký &amp; Số xe</h2>
+            <p class="card-sub">Nhập số điện thoại đã dùng khi đăng ký để xem toàn bộ danh sách người đi, mở lại mã QR hoặc xem số xe.</p>
+          </div>
+
+          <form id="lookup-form" class="lookup-form" novalidate>
+            <div class="field-group">
+              <label for="input-lookup-phone" class="field-label">Số điện thoại (10 số)</label>
+              <div class="lookup-input-row">
+                <input
+                  type="tel"
+                  id="input-lookup-phone"
+                  name="lookupPhone"
+                  class="field-input mono-num"
+                  placeholder="0398528193"
+                  inputmode="tel"
+                  autocomplete="tel"
+                  maxlength="13"
+                  required
+                />
+                <button type="submit" id="btn-lookup-submit" class="btn btn-primary lookup-btn">
+                  Tra cứu
+                </button>
+              </div>
+              <p class="field-error" id="err-lookupPhone" role="alert" hidden></p>
+            </div>
+          </form>
+
+          <div id="lookup-results" class="lookup-results" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Chân trang tối giản tuyệt đối (1 đường kẻ mảnh + đúng 3 mục theo SPEC) -->
+    <footer class="site-footer">
+      <div class="footer-row">
+        <span class="footer-org" id="footer-org">Đoàn TTNPT Trúc Lâm Tây Thiên</span>
+        <a href="tel:0398528193" class="footer-phone mono-num" id="footer-phone">
+          0398 528 193 · Thanh Thủy
+        </a>
+        <button type="button" class="footer-replay" id="btn-replay-intro">
+          Xem lại hiệu ứng
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Thư viện qrcode cục bộ vẽ trực tiếp chuỗi payOS VA ra canvas -->
+  <script src="./vendor/qrcode.min.js" defer></script>
+  <script src="./app.js?v=4" defer></script>
+</body>
+</html>
